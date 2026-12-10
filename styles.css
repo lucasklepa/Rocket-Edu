@@ -105,28 +105,53 @@ button {
   white-space: nowrap;
 }
 
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex: 0 0 auto;
+}
+
+.download-btn {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border-radius: 999px;
+  background: var(--media-bg);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 160ms ease, transform 160ms ease;
+}
+
+.download-btn:hover {
+  background: #111;
+}
+
+.download-btn:active {
+  transform: scale(0.97);
+}
+
+.download-btn:focus-visible {
+  outline: 2px solid var(--nav-ink);
+  outline-offset: 3px;
+}
+
+.download-btn svg {
+  width: 15px;
+  height: 15px;
+}
+
 /* ---------- Main ---------- */
 
 main {
   padding-top: 20px;
-  padding-bottom: 80px;
-}
-
-.site-footer {
-  padding-bottom: 56px;
-}
-
-.site-footer p {
-  max-width: 720px;
-  margin: 0 auto;
-  padding: 18px 28px;
-  border-radius: 4px;
-  background: #ececec;
-  font-size: 14px;
-  line-height: 1.5;
-  color: var(--muted-ink);
-  text-align: center;
-  text-wrap: pretty;
+  padding-bottom: 120px;
 }
 
 .product[hidden] {
@@ -575,15 +600,7 @@ body.lightbox-open {
 
   main {
     padding-top: 16px;
-    padding-bottom: 64px;
-  }
-
-  .site-footer {
-    padding-bottom: 40px;
-  }
-
-  .site-footer p {
-    padding: 16px 20px;
+    padding-bottom: 100px;
   }
 
   .features {
@@ -618,8 +635,7 @@ body.lightbox-open {
   }
 
   .site-note {
-    font-size: 12px;
-    line-height: 15px;
+    display: none;
   }
 
   .feature-title {
